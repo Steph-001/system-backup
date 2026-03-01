@@ -1,0 +1,20 @@
+# Essential tools manually installed
+bat
+clangd
+clang-format
+fd-find
+fzf
+git
+htop
+imagemagick
+neovim
+nodejs
+pgn-extract
+pipx
+python3-pip
+python3-venv
+rclone
+syncthing
+tree
+wget
+zsh

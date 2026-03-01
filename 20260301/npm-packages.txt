@@ -1,0 +1,7 @@
+name
+dependencies
+corepack
+version
+overridden
+version
+overridden

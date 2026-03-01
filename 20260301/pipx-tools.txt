@@ -1,0 +1,8 @@
+venvs are in /home/steph/.local/share/pipx/venvs
+apps are exposed on your $PATH at /home/steph/.local/bin
+manual pages are exposed at /home/steph/.local/share/man
+   package aider-chat 0.85.1, installed using Python 3.12.3
+    - aider
+   package yt-dlp 2025.6.30, installed using Python 3.12.3
+    - yt-dlp (symlink missing or pointing to unexpected location)
+    - man1/yt-dlp.1 (symlink missing or pointing to unexpected location)

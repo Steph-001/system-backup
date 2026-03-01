@@ -1,0 +1,2 @@
+brew "bfg"
+brew "python-tk@3.14"
